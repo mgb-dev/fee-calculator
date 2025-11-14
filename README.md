@@ -71,6 +71,32 @@ The app extracts all values from the image, applies the fee table, and returns t
 | **Architecture**    | Offline SPA                  | No external assets or network use |
 | **Dev Environment** | [Vite][vite]                 | Fast and comfortable development  |
 
+## 🏗️📝📐 Architecture Diagram
+
+```mermaid
+---
+title: Main modules and its interactions
+---
+
+flowchart TD;
+    main(Fee Calculator)
+    calc(Calculation)
+    img(Image Processing)
+    db("StrDB (LocalStorage)")
+    format("Formatting")
+    ocr("Tesseract.js
+     (OCR Engine)")
+
+    main -->|user input|img
+    main-->|last result|db
+    main-->|convertion table|db
+    img -->|cleanup image|ocr
+    ocr-->|recognized text|format
+    format-->|number list|calc
+    db-->|convertion table|calc
+    calc-->|results|main
+```
+
 ## 🧱 Build <a id="build"></a>
 
 1. clone the repo
