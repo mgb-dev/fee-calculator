@@ -6,7 +6,7 @@
 
 > [!NOTE]
 > **CURRENTLY UNDER DEVELOPMENT**
-> This project is in a non buildable state and it is discouraged to be tested
+> This project is in a **NON** buildable state and it is discouraged to be tested
 
 <!-- TODO: TOC -->
 
@@ -34,8 +34,6 @@ Built for real-world needs and personal learning, it aims to:
 - Learn efficient local data persistance with **LocalStorage**,
 - Practice Agile project organization using **GitHub Projects**.
 
----
-
 ## 📚 Story Time <a id="story-time"></a>
 
 On my current day job there is a "fee table" that has to be applied to the each bill payment.
@@ -52,8 +50,6 @@ So, the need for this app was born
 
 The app extracts all values from the image, applies the fee table, and returns the total — instantly.
 
----
-
 ## ⚙️ Features <a id="features"></a>
 
 ✅ **Offline-first:** Works entirely in the browser, even without Internet.  
@@ -65,8 +61,6 @@ The app extracts all values from the image, applies the fee table, and returns t
 ✅ **Data persistence:** Keeps only the last result and lookup table between sessions.  
 ✅ **Lightweight preprocessing:** Enhances image contrast and clarity before OCR.
 
----
-
 ## 🧩 Tech Stack <a id="tech-stack"></a>
 
 | Area                | Technology                   | Notes                             |
@@ -77,34 +71,24 @@ The app extracts all values from the image, applies the fee table, and returns t
 | **Architecture**    | Offline SPA                  | No external assets or network use |
 | **Dev Environment** | [Vite][vite]                 | Fast and comfortable development  |
 
----
-
 ## 🧱 Build <a id="build"></a>
 
 1. clone the repo
 1. `npm run build`
 1. open `dist/index.html` in your favorite browser
 
----
-
 ## 🔬 Learning Objectives <a id="learning-objectives"></a>
 
-Build small, learn big.
+> Build small, learn big.
+
 This project doubles as a learning journey into:
 
 - Building self-contained, offline web apps,
-
 - Understanding OCR pipelines and preprocessing,
-
 - Using LocalStorage for persistent storage,
-
 - Using `ArrayBuffers` to manipulate binary data
-
 - Applying Agile methods to personal software projects,
-
 - Managing development transparently with GitHub Projects.
-
----
 
 ## 🤝 Contributing <a id="contributing"></a>
 
@@ -117,14 +101,10 @@ Label it appropriately (feature, bug, learning, etc.).
 
 Join the discussion in the GitHub Project board.
 
----
-
 ## 📜 License <a id="license"></a>
 
 This project is released under the MIT License.
 You’re free to use, modify, and distribute it for personal or educational purposes.
-
----
 
 ## 🧍Author <a id="author"></a>
 
