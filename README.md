@@ -4,6 +4,10 @@
 
 ---
 
+> [!NOTE]
+> **CURRENTLY UNDER DEVELOPMENT**
+> This project is in a non buildable state and it is discouraged to be tested
+
 <!-- TODO: TOC -->
 
 ## Table of Contents <a id="toc"></a>
