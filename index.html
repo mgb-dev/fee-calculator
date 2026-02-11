@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/styles/index.css" />
+    <title>Ticket Price Reader</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🎫 Ticket Price Reader</h1>
+        <p>Upload ticket image to detect and calculate fees</p>
+      </header>
+
+      <main>
+        <!-- Image Upload Section -->
+        <section class="upload-section">
+          <div class="upload-area" id="uploadArea">
+            <div class="upload-content">
+              <div class="upload-icon">📷</div>
+              <p>Tap to upload ticket image</p>
+              <p class="upload-hint">Supports JPG, PNG, WebP</p>
+            </div>
+            <input type="file" id="imageInput" accept="image/*" hidden />
+          </div>
+          <div class="image-preview" id="imagePreview" style="display: none">
+            <img id="previewImg" alt="Ticket preview" />
+            <button class="remove-image" id="removeImage">✕</button>
+          </div>
+        </section>
+
+        <!-- Price Range Settings -->
+        <section class="settings-section">
+          <h2>💰 Price Range Settings</h2>
+          <div class="range-container" id="rangeContainer">
+            <!-- Dynamic range inputs will be added here -->
+          </div>
+          <button class="add-range-btn" id="addRangeBtn">
+            + Add Price Range
+          </button>
+        </section>
+
+        <!-- OCR Results -->
+        <section
+          class="results-section"
+          id="resultsSection"
+          style="display: none"
+        >
+          <h2>📊 Detection Results</h2>
+          <div class="results-summary">
+            <div class="result-item">
+              <span class="label">Items Found:</span>
+              <span class="value" id="itemsCount">0</span>
+            </div>
+            <div class="result-item">
+              <span class="label">Total Fees:</span>
+              <span class="value" id="totalFees">$0.00</span>
+            </div>
+          </div>
+          <div class="detected-prices" id="detectedPrices">
+            <!-- Detected prices will be listed here -->
+          </div>
+        </section>
+
+        <!-- Process Button -->
+        <button class="process-btn" id="processBtn" disabled>
+          🔍 Process Ticket
+        </button>
+      </main>
+    </div>
+
+    <script defer type="module" src="src/main.js"></script>
+  </body>
+</html>
