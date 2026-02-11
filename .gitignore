@@ -1,3 +1,10 @@
+# [Directories]
+
 node_modules/
 assets/
 dist/
+.vite/
+
+# [Files]
+
+package-lock.json
