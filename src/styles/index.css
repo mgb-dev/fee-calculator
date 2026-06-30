@@ -202,7 +202,7 @@ header p {
   border-color: #667eea;
 }
 
-.add-range-btn {
+.action-range-btn {
   width: 100%;
   background: #28a745;
   color: white;
@@ -216,7 +216,7 @@ header p {
   margin-top: 10px;
 }
 
-.add-range-btn:hover {
+.open-range-btn:hover {
   background: #218838;
 }
 
