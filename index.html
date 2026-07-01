@@ -31,13 +31,15 @@
         </section>
 
         <!-- Price Range Settings -->
-        <section class="settings-section">
+        <section id="settingsSection" class="settings-section">
           <h2>💰 Price Range Settings</h2>
-          <div class="range-container" id="rangeContainer">
-            <!-- Dynamic range inputs will be added here -->
-          </div>
-          <button class="add-range-btn" id="addRangeBtn">
-            + Add Price Range
+          <button
+            class="action-range-btn"
+            id="openRangeDialogBtn"
+            commandfor="rangeDialog"
+            command="--open-dialog"
+          >
+            Open Range Table
           </button>
         </section>
 
