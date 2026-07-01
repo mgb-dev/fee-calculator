@@ -41,6 +41,49 @@
           >
             Open Range Table
           </button>
+          <dialog class="settings-section" id="rangeDialog">
+            <div class="range-item">
+              <div class="range-header">
+                <span class="range-label">Add Price Range</span>
+              </div>
+              <form class="range-inputs" id="rangeForm">
+                <div class="input-group">
+                  <label for="maxPriceInput">Max Price ($)</label>
+                  <input
+                    required
+                    type="number"
+                    id="maxPriceInput"
+                    step="0.01"
+                    min="0"
+                  />
+                </div>
+                <div class="input-group">
+                  <label for="feeInput">Fee ($)</label>
+                  <input
+                    required
+                    type="number"
+                    id="feeInput"
+                    step="0.01"
+                    min="0"
+                  />
+                </div>
+                <button class="action-range-btn" id="addRangeBtn">
+                  + Add Range
+                </button>
+              </form>
+            </div>
+            <table id="priceRangeTable">
+              <thead>
+                <tr>
+                  <th>Max Value ($)</th>
+                  <th>Associated Fee ($)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr></tr>
+              </tbody>
+            </table>
+          </dialog>
         </section>
 
         <!-- OCR Results -->
